@@ -1,0 +1,38 @@
+.main {
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    text-align: center;
+    margin-left: 80vh;
+    margin-top: 25vh;
+    color: white;
+    background: linear-gradient(45deg, red, blue);
+    animation: timer 1s linear infinite;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 30px;
+}
+
+@keyframes timer {
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
+
+.bt {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#bt1,
+#bt2,
+#bt3 {
+    height: 30px;
+    width: 70px;
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    border-radius: 20px;
+}

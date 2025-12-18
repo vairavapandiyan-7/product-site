@@ -1,0 +1,19 @@
+.main {
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    text-align: center;
+    margin-left: 80vh;
+    margin-top: 25vh;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(45deg, red, blue);
+    animation: timer 1s linear infinite;
+    border-radius: 30px;
+}
+
+@keyframes timer {
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
